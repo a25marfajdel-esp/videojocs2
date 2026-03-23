@@ -1,7 +1,11 @@
 <?php include_once "header.php"; ?>
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
 <div class="row">
     <div class="mb-3">
+    <div class="d-flex justify-content-center gap-3">
+        <a href="index.php" class="btn btn-outline-success">
+            Retornar Index
+        </a>
+</div>
         <h1>Registrar videojuego</h1>
         <form action="registrar.php" method="POST">
             <div class="form-group">

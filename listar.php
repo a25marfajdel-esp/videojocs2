@@ -4,7 +4,11 @@ $mysqli = include_once "connexio.php";
 $resultado = $mysqli->query("SELECT id, nombre, descripcion FROM videojuegos");
 $videojuegos = $resultado->fetch_all(MYSQLI_ASSOC);
 ?>
-<a href="index.php" class="btn btn-outline-success">Retornar Index</a>
+<div class="d-flex justify-content-center gap-3">
+        <a href="index.php" class="btn btn-outline-success">
+            Retornar Index
+        </a>
+</div>
 <table class="table tabler-dark table-hover">
             <thead>
                 <tr>

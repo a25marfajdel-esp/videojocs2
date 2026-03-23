@@ -5,8 +5,6 @@
   <h1>Aplicació videojocs</h1>
   <nav class="navbar bg-body-tertiary">
   <form class="container-fluid justify-content-start">
-    <a href="listar.php" class="btn btn-outline-success">Veure llistat</a>
-    <a href="crear.php" class="btn btn-outline-success">Crear videojocs</a>
   </form>
 </nav>
 </div>
